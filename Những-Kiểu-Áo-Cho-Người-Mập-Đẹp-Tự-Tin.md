@@ -1,4 +1,4 @@
-Các nàng mập thường e ngại về vóc dáng của mình. Nếu vậy, hãy cùng Đồng Phục Miền Trung tham khảo ngay những kiểu áo cho người mập được tổng hợp dưới đây để tự tạo phong cách cho chính mình và hách dáng thon gọn tự tin bạn nhé!
+Các nàng mập thường e ngại về vóc dáng của mình. Nếu vậy, hãy cùng Đồng Phục Miền Trung tham khảo ngay [những kiểu áo cho người mập](https://github.com/Dongphucmientrung/kinhnghiemhay/wiki/Nh%E1%BB%AFng-Ki%E1%BB%83u-%C3%81o-Cho-Ng%C6%B0%E1%BB%9Di-M%E1%BA%ADp-%C4%90%E1%BA%B9p-T%E1%BB%B1-Tin) được tổng hợp dưới đây để tự tạo phong cách cho chính mình và hách dáng thon gọn tự tin bạn nhé!
 
 ## Các Kiểu Áo Cho Người Mập
 ✓ Để nàng mũm mĩm hách dáng thon gọn và tự tin khoe cá tính thì nhất định phải ghi nhớ những kiểu áo này, bạn sẽ bất ngờ khi chính mình trải nghiệm đấy:
