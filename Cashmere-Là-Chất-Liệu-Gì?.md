@@ -1,4 +1,4 @@
-Vải cashmere mặc dù khá quen thuộc với người tiê dung nhưng không phải ai cũng hiểu hết về loại chất liệu này. Cùng khám phá một vài điều ít ai biết về cashmere cũng như để trả lời cho câu hỏi cashmere là chất liệu gì ngay cùng Đồng Phục Miền Trung bạn nhé!
+Vải cashmere mặc dù khá quen thuộc với người tiê dung nhưng không phải ai cũng hiểu hết về loại chất liệu này. Cùng khám phá một vài điều ít ai biết về cashmere cũng như để trả lời cho câu hỏi [cashmere là chất liệu gì](https://github.com/Dongphucmientrung/kinhnghiemhay/wiki/Cashmere-L%C3%A0-Ch%E1%BA%A5t-Li%E1%BB%87u-G%C3%AC%3F) ngay cùng Đồng Phục Miền Trung bạn nhé!
  
 
 ## Vải Cashmere Là Gì? 
