@@ -1,4 +1,4 @@
-Đồng phục Grabbike 2020 có một vài sự thay đổi trong thiết kế cũng như về quy định sử dụng. Cùng Đồng Phục Miền Trung tìm hiểu chi tiết ngay bạn nhé!
+[Đồng phục Grabbike 2020](https://github.com/Dongphucmientrung/kinhnghiemhay/wiki/Chi-Ti%E1%BA%BFt-V%E1%BB%81-Quy-%C4%90%E1%BB%8Bnh-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Grabbike-2020) có một vài sự thay đổi trong thiết kế cũng như về quy định sử dụng. Cùng Đồng Phục Miền Trung tìm hiểu chi tiết ngay bạn nhé!
 
 Từ ngày 30/5/2020, hãng Grab đã cập nhật lại thiết kế của đồng phục Grabbike 2020 cũng như bảng giá đồng phục. Nội dung bài viết này sẽ cập nhật thông tin chia tiết cho bạn, cùng tham khảo ngay nhé!
 
