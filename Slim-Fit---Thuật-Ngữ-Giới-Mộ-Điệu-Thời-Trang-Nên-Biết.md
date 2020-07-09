@@ -1,4 +1,4 @@
-Slim fit là từ ngữ có mật độ xuất hiện khá nhiều trong trang phục thời trang, ăn mặc, mua sắm. Nếu bạn hay được nghe nhưng lại chưa hiểu về những thuật ngữ này, hãy cùng Đồng Phục Miền Trung đọc ngay bài viết dưới đây để hiểu rõ hơn bạn nhé!
+[Slim fit](https://github.com/Dongphucmientrung/kinhnghiemhay/wiki/Slim-Fit---Thu%E1%BA%ADt-Ng%E1%BB%AF-Gi%E1%BB%9Bi-M%E1%BB%99-%C4%90i%E1%BB%87u-Th%E1%BB%9Di-Trang-N%C3%AAn-Bi%E1%BA%BFt) là từ ngữ có mật độ xuất hiện khá nhiều trong trang phục thời trang, ăn mặc, mua sắm. Nếu bạn hay được nghe nhưng lại chưa hiểu về những thuật ngữ này, hãy cùng Đồng Phục Miền Trung đọc ngay bài viết dưới đây để hiểu rõ hơn bạn nhé!
 
 ## Slim Fit Là Gì? 
 ✓ Trước khi hiểu slim fit là gì, hãy cùng thử dịch nghĩa của cụm từ này bạn nhé. Slim nghĩ là thon gọn, nhỏ, gầy. Fit có thể hiểu là vừa vạn, ôm dáng.
