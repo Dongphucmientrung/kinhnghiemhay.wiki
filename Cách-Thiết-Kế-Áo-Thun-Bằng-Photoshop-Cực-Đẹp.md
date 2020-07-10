@@ -1,4 +1,4 @@
-Có khá nhiều phần mềm được ứng dụng để thiết kế áo thun hiện nay. Trong đó, photoshop là một trong những phần mềm được ưa chuộng phổ biến nhất hiện nay bởi những tính năng vượt bậc mà nó mang lại cho người dùng. Hãy cùng Đồng Phục Miền Trung học cách thiết kế áo thun bằng photoshop cực đơn giản để tự tạo cho mình một thiết kế áo đẹp mang phong cách riêng của mình bạn nhé!  
+Có khá nhiều phần mềm được ứng dụng để thiết kế áo thun hiện nay. Trong đó, photoshop là một trong những phần mềm được ưa chuộng phổ biến nhất hiện nay bởi những tính năng vượt bậc mà nó mang lại cho người dùng. Hãy cùng Đồng Phục Miền Trung học [cách thiết kế áo thun bằng photoshop ](https://github.com/Dongphucmientrung/kinhnghiemhay/wiki/C%C3%A1ch-Thi%E1%BA%BFt-K%E1%BA%BF-%C3%81o-Thun-B%E1%BA%B1ng-Photoshop-C%E1%BB%B1c-%C4%90%E1%BA%B9p) cực đơn giản để tự tạo cho mình một thiết kế áo đẹp mang phong cách riêng của mình bạn nhé!  
 
 ## Nhu Cầu Tự Thiết Kế Áo Thun
 ✓ Sở hữu một mẫu áo thun (đặc biệt là đồng phục) đẹp ấn tượng mang phong cách riêng chính là nhu cầu của đa số cá nhân, tập thể. Và hơn hết, mọi người thường mong muốn có thể tự lên ý tưởng là thiết kế áo mẫu áo đồng phục ấy. 
