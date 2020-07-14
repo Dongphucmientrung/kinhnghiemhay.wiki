@@ -1,4 +1,4 @@
-2 loại mực được sử dụng trong in lụa phổ biến nhất là mực in gốc nước và mực in gốc dầu. Nội dung hôm nay hãy cùng Đồng Phục Miền Trung cập nhật chi tiết từng loại và so sánh điểm khác nhau giữa chúng bạn nhé!
+2 loại mực được sử dụng trong in lụa phổ biến nhất là [mực in gốc nước và mực in gốc dầu](https://github.com/Dongphucmientrung/kinhnghiemhay/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-M%E1%BB%B1c-In-G%E1%BB%91c-N%C6%B0%E1%BB%9Bc-V%C3%A0-M%E1%BB%B1c-In-G%E1%BB%91c-D%E1%BA%A7u). Nội dung hôm nay hãy cùng Đồng Phục Miền Trung cập nhật chi tiết từng loại và so sánh điểm khác nhau giữa chúng bạn nhé!
 
 ## Mực In Gốc Nước
 ✓ Mực in gốc nước còn gọi là mực nước hay water-based-ink. Loại mực này thường có đặc tính hòa tan trong nước dễ dàng ở 50-60 độ C và khó tan ở nhiệt độ thấp hơn 25 độ C. 
