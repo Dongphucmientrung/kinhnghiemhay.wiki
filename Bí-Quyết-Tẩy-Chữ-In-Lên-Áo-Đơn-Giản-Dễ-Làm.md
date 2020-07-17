@@ -1,4 +1,4 @@
-Có rất nhiều lý do khiến người tiêu dùng không thích những hình in, chữ in trên áo. Vậy nên mong muốn của họ chính là tìm cách để tẩy chúng đi. Cùng đọc ngay những bí quyết tẩy chữ in lên áo được tổng hợp dưới đây để có thông tin hữu ích cho mình bạn nhé!
+Có rất nhiều lý do khiến người tiêu dùng không thích những hình in, chữ in trên áo. Vậy nên mong muốn của họ chính là tìm cách để tẩy chúng đi. Cùng đọc ngay những [bí quyết tẩy chữ in lên áo](https://github.com/Dongphucmientrung/kinhnghiemhay/wiki/B%C3%AD-Quy%E1%BA%BFt-T%E1%BA%A9y-Ch%E1%BB%AF-In-L%C3%AAn-%C3%81o-%C4%90%C6%A1n-Gi%E1%BA%A3n-D%E1%BB%85-L%C3%A0m) được tổng hợp dưới đây để có thông tin hữu ích cho mình bạn nhé!
 
 ## Tại Sao Phải Tẩy Chữ In Lên Áo
 
