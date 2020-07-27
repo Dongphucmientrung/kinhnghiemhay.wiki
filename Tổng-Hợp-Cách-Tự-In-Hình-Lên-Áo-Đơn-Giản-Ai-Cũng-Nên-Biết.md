@@ -1,4 +1,4 @@
-Bạn muốn biến tấu cho chiếc áo thun của mình trở nên độc đáo và ấn tượng hơn. Bạn đang tìm kiếm cách tự in hình lên áo dễ thực hiện? Vậy đừng bỏ qua những thông tin được Đồng Phục Miền Trung chia sẻ ở đây nhé!
+Bạn muốn biến tấu cho chiếc áo thun của mình trở nên độc đáo và ấn tượng hơn. Bạn đang tìm kiếm [cách tự in hình lên áo](https://github.com/Dongphucmientrung/kinhnghiemhay/wiki/T%E1%BB%95ng-H%E1%BB%A3p-C%C3%A1ch-T%E1%BB%B1-In-H%C3%ACnh-L%C3%AAn-%C3%81o-%C4%90%C6%A1n-Gi%E1%BA%A3n-Ai-C%C5%A9ng-N%C3%AAn-Bi%E1%BA%BFt) dễ thực hiện? Vậy đừng bỏ qua những thông tin được Đồng Phục Miền Trung chia sẻ ở đây nhé!
 
 ## Cách In Hình Lên Áo Bằng Bàn Ủi  
 Ngày nay, nhiều bạn muốn thể hiện hết óc sáng tạo của mình trên chính những chiếc áo thun trơn - là item mà bất kỳ ai cũng sở hữu. Chính vì vậy mà các bạn ấy đã tìm hiểu những cách in hình lên áo bằng bàn ủi và giấy in chuyển nhiệt thủ công thay vì nhờ đến sự hỗ trợ của các đơn vị in may. 
